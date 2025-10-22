@@ -19,7 +19,7 @@ import { selectBlogSearch } from "../../store/blogs/selectors";
 import Text2 from "../../components/text/Text2";
 import ShoppingCartOutlinedIcon from "@mui/icons-material/ShoppingCartOutlined";
 import RemoveRedEyeOutlinedIcon from "@mui/icons-material/RemoveRedEyeOutlined";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link as RouterLink } from "react-router-dom";
 
 const Dashboard = () => {
   const [isPublished, setIsPublished] = useState(false);
@@ -106,6 +106,28 @@ const Dashboard = () => {
         }}
       >
         <Box sx={{ display: "flex", flexDirection: "column", gap: "20px" }}>
+
+          <Button
+            component={RouterLink}
+            to="/product"
+            variant="contained"
+            sx={{
+              backgroundColor: "#ff7a18",
+              borderRadius: "6px",
+              width: "352px",
+              height: "64px",
+              fontSize: "20px",
+              lineHeight: "60px",
+              textTransform: "uppercase",
+              color: "#ffffff",
+              fontWeight: 700,
+              mb: 1,
+              "&:hover": { backgroundColor: "#ff6a00" },
+            }}
+          >
+            Our New Product
+          </Button>
+
           <Button
             variant="contained"
             sx={{
